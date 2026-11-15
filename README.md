@@ -75,3 +75,14 @@ This README documents the current Android project configuration and declared ser
 ## License
 
 No license is specified here. Unless a license is added to the repository, standard copyright restrictions apply.
+
+---
+
+## Ownership and credits
+
+- **Project owner / creator:** Shiva Putti
+- **GitHub:** [@puttishiva147](https://github.com/puttishiva147)
+- **Repository:** [puttishiva147/NTT-Not-That-Type](https://github.com/puttishiva147/NTT-Not-That-Type)
+- **Documentation reviewed:** 15 November 2026
+
+Repository creation time and latest source update are maintained by GitHub repository metadata and commit history. The documentation review date above is not a substitute for either timestamp. Third-party libraries, APIs, trademarks and platform components retain their respective owners' rights and licence terms.
