@@ -156,3 +156,17 @@ jobs:
           overwrite_files: true
           files: |
             ${{ env.APK_PATH }}
+      - name: Publish standalone APK for AppKart
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: appkart-latest
+          name: NTT — Latest APK
+          body: |
+            Latest debug APK built from the repository source.
+            This is a debug-signed build, not a production-signed release.
+          prerelease: true
+          draft: false
+          make_latest: false
+          overwrite_files: true
+          files: |
+            ${{ env.APK_PATH }}
