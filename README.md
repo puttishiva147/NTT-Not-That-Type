@@ -1,9 +1,5 @@
 # NTT — Not That Type
 
-<p align="center">
-  <a href="https://shiva-technologies-group.vercel.app/"><img src="https://img.shields.io/badge/Explore%20STG-Official%20Website-C9A96E?style=for-the-badge&labelColor=111111" alt="Explore Shiva Technologies Group" /></a>
-</p>
-
 NTT is an Android screen-understanding and accessibility assistant. It is designed to help users read on-screen text and numbers, understand regional number/price formats, and access quick speech and floating-assistant controls.
 
 > **Important:** NTT uses Android accessibility and overlay capabilities. Enable these only if you understand and want the associated functionality. Behaviour depends on the permissions granted on your device.
